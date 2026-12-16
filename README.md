@@ -56,6 +56,18 @@ Install any required dependencies:
 pip install -r requirements.txt
 ```
 
+## Script Usage
+
+`lib/generate_log.py` creates a dated `log_YYYYMMDD.txt` file from a list of log entries and fetches a sample post title from JSONPlaceholder.
+
+From the repository root, run:
+
+```bash
+python3 lib/generate_log.py
+```
+
+Alternatively, from the `lib` directory, run `python3 generate_log.py`.
+
 ## Tasks
 
 ### Task 1: Define the Problem
